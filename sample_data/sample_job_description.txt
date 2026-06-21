@@ -1,0 +1,26 @@
+Job Title: Data Analyst
+
+We are looking for a Data Analyst to join our growing analytics team. The ideal
+candidate has strong experience with SQL, Python, and data visualization tools,
+and is comfortable working with large datasets to extract actionable business
+insights.
+
+Responsibilities:
+- Write complex SQL queries to extract and transform data from relational databases
+- Build dashboards and reports using Tableau or Power BI
+- Use Python (Pandas, NumPy) for data cleaning and exploratory analysis
+- Apply statistical methods to identify trends and anomalies
+- Collaborate with product and marketing teams to define key metrics
+- Present findings to non-technical stakeholders in a clear, actionable way
+
+Required Skills:
+- 2+ years of experience in a data analyst or similar role
+- Strong proficiency in SQL and Python
+- Experience with data visualization tools (Tableau, Power BI, or similar)
+- Familiarity with statistics and A/B testing
+- Excellent communication skills
+
+Nice to Have:
+- Experience with cloud data warehouses (Snowflake, BigQuery, Redshift)
+- Familiarity with version control (Git)
+- Exposure to machine learning concepts
